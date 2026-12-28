@@ -22,19 +22,6 @@
   <img src="https://img.shields.io/badge/MVVM-14110F?style=for-the-badge" alt="MVVM">
 </p>
 
-## Featured work
-
-### TableCRM
-
-An iOS app for the staff who assemble and deliver flower orders. I built it from scratch at productLap.com in SwiftUI and UIKit, with a URLSession networking layer for its REST APIs.
-
-- Token and QR sign-in
-- Orders by day, with search and filters that stack
-- Client chat with photos and read receipts
-- Loyalty points, and payment by cash, card or QR
-
-[See the full case study](https://marvakhmed.github.io)
-
 ## Experience
 
 | Role | Company | Dates |

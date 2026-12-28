@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Marwa Ahmed, iOS Developer" width="100%">
+  <img src="./name.svg" alt="Marwa Ahmed, iOS Developer" width="50%"><img src="https://streak-stats.demolab.com/?user=MarvAkhmed&hide_border=true&border_radius=0&background=14110F&ring=D9824A&fire=E08D55&currStreakNum=F3E7D6&sideNums=F3E7D6&currStreakLabel=E08D55&sideLabels=E8D9C5&dates=CDBBA4&stroke=3A2418" alt="GitHub contributions and streak" width="50%">
 </p>
 
 <p align="center">
@@ -43,9 +43,3 @@ An iOS app for the staff who assemble and deliver flower orders. I built it from
 | iOS Developer | 5D Hub, remote (New York) | Mar 2025 to Aug 2025 |
 
 At 5D Hub I built screens from Figma, fixed network bugs, and led the team for a month, reviewing merge requests.
-
-## GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=MarvAkhmed&hide_border=true&background=14110F&ring=D9824A&fire=E08D55&currStreakNum=F3E7D6&sideNums=F3E7D6&currStreakLabel=E08D55&sideLabels=E8D9C5&dates=CDBBA4&stroke=6B4630" alt="GitHub contributions and streak" width="100%">
-</p>

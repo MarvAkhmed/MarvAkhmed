@@ -33,17 +33,7 @@ An iOS app for the staff who assemble and deliver flower orders. I built it from
 - Client chat with photos and read receipts
 - Loyalty points, and payment by cash, card or QR
 
-<p align="center">
-  <img src="https://marvakhmed.github.io/images/ord_phone.jpg" alt="Order details with the status menu open" width="31%">
-  &nbsp;
-  <img src="https://marvakhmed.github.io/images/fil_phone.jpg" alt="Order filters by status, payment and date" width="31%">
-  &nbsp;
-  <img src="https://marvakhmed.github.io/images/loy_phone.jpg" alt="Loyalty card and payment screen" width="31%">
-</p>
-
-<p align="center">
-  <a href="https://marvakhmed.github.io"><b>See the full case study</b></a>
-</p>
+[See the full case study](https://marvakhmed.github.io)
 
 ## Experience
 

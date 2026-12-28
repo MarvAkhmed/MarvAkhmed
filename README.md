@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Marwa Ahmed, iOS Developer" width="100%">
+  <img src="./banner.svg" alt="Marwa Ahmed, iOS Developer" width="100%">
 </p>
 
 <p align="center">
